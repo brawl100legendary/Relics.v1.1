@@ -59,8 +59,8 @@ public final class ItemFactory {
 
         meta.displayName(LEGACY.deserialize(type.getDisplayName()));
         List<Component> lore = type.getLore().stream()
-                .map(LEGACY::deserialize)
-                .toList();
+        .map(s -> (Component) LEGACY.deserialize(s))
+        .toList();
         meta.lore(lore);
         meta.setCustomModelData(config.getCustomModelData(type));
         meta.getPersistentDataContainer().set(relicKey, PersistentDataType.STRING, type.getId());
