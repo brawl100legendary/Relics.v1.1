@@ -1,0 +1,140 @@
+# ============================================================
+# DivineRelics — Конфигурация плагина (v1.1.0)
+# ============================================================
+
+disabled-worlds:
+  - spawn
+  - lobby
+
+anti-simultaneous-lock-ms: 400
+
+# ------------------------------------------------------------
+# 1. Оружие: Divine Justice
+# ------------------------------------------------------------
+divine-justice:
+  material: NETHERITE_SPEAR
+  custom-model-data: 1001
+  sharpness-level: 10
+  lunge-level: 5
+  max-charges: 5
+  charge-cooldown-seconds: 10
+  base-dash-speed: 1.35
+  lunge-speed-per-level: 0.16
+  fall-boost-multiplier: 0.65
+  max-dash-speed: 3.2
+  no-hunger-cost: true
+
+# ------------------------------------------------------------
+# 2. Реликвии (5 книг с CustomModelData)
+# ------------------------------------------------------------
+relics:
+  phoenix:
+    custom-model-data: 2001
+    passive-burning-bonus: 0.20
+    meteor-cooldown: 15
+    meteor-range: 35.0
+    meteor-max-damage: 100.0
+    meteor-radius: 6.0
+    meteor-shield-durability-loss: 0.30
+    meteor-fire-ticks: 100
+    rebirth-cooldown: 60
+    rebirth-regen-seconds: 5
+    rebirth-regen-amplifier: 2
+    rebirth-radius: 5.5
+    rebirth-damage: 25.0
+    rebirth-knockback: 1.4
+
+  abyss:
+    custom-model-data: 2002
+    passive-lifesteal: 0.10
+    rift-cooldown: 20
+    rift-distance: 7.0
+    rift-radius: 5.0
+    rift-delay-seconds: 2
+    rift-damage: 60.0
+    vanish-cooldown: 45
+    vanish-duration-seconds: 4
+    vanish-speed-amplifier: 1
+    vanish-empowered-multiplier: 1.75
+
+  thunder:
+    custom-model-data: 2003
+    passive-hit-interval: 3
+    passive-arc-damage: 15.0
+    passive-arc-radius: 6.0
+    smite-cooldown: 18
+    smite-range: 30.0
+    smite-damage: 70.0
+    smite-stun-seconds: 1.5
+    smite-chain-damage: 35.0
+    smite-chain-radius: 5.0
+    smite-chain-max-targets: 3
+    dash-cooldown: 25
+    dash-distance: 8.0
+    dash-damage: 35.0
+    dash-knockback: 1.2
+
+  frost:
+    custom-model-data: 2004
+    passive-slow-seconds: 2
+    passive-slow-amplifier: 0
+    prison-cooldown: 22
+    prison-range: 28.0
+    prison-damage: 65.0
+    prison-root-seconds: 2
+    zero-cooldown: 55
+    zero-radius: 6.0
+    zero-duration-seconds: 5
+    zero-slow-amplifier: 4
+    zero-final-damage: 45.0
+
+  chronos:
+    custom-model-data: 2005
+    passive-save-chance: 0.10
+    passive-restore-hp: 8.0
+    passive-cooldown: 120
+    timestop-cooldown: 40
+    timestop-radius: 5.0
+    timestop-duration-seconds: 2
+    timestop-damage: 30.0
+    rewind-cooldown: 60
+    rewind-delay-seconds: 5
+
+# ------------------------------------------------------------
+# 3. Кулак стойкости (Щит + 4 тотема)
+# ------------------------------------------------------------
+fist-of-fortitude:
+  base-custom-model-data: 3000     # 3000..3004 (по числу активных зелёных камней)
+  bonus-health: 4.0                # +2 сердца (4 HP)
+  bonus-armor: 3.0                 # +3 брони
+  bonus-armor-toughness: 2.0       # +2 стойкости брони
+  max-totems: 4
+  lmb-cooldown: 20                 # КД ЛКМ в ведущей руке (сек)
+  lmb-radius: 6.0
+  lmb-knockback: 1.65
+  lmb-regen-seconds: 4
+  lmb-regen-amplifier: 1           # Регенерация II
+
+# ------------------------------------------------------------
+# 4. Кастомные ТНТ-вагонетки
+# ------------------------------------------------------------
+tnt-minecarts:
+  magnetic:
+    custom-model-data: 4001
+    radius: 7.5
+    damage: 16.0
+    pull-strength: 1.35
+  chaos:
+    custom-model-data: 4002
+    radius: 7.0
+    effect-duration-seconds: 15
+    weakness-amplifier: 2          # Слабость III
+    poison-amplifier: 2            # Отравление III
+
+# ------------------------------------------------------------
+# 5. Ядовитая паутина
+# ------------------------------------------------------------
+poison-cobweb:
+  custom-model-data: 5001
+  poison-amplifier: 2              # Отравление III
+  craft-result-amount: 2
